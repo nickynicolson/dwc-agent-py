@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dwc-agent-py"
+version = "0.1.0"
+description = "A Python port of the Ruby dwc_agent gem for parsing Darwin Core agent strings"
+readme = "README.md"
+authors = [
+    { name = "Nicky Nicolson", email = "n.nicolson@kew.org" }
+]
+license = "MIT"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Text Processing :: Linguistic",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+keywords = ["biodiversity", "darwin-core", "parser", "collector", "taxonomy"]
+dependencies = [
+    "namae-py>=0.1.0"
+]
+requires-python = ">=3.7"
+
+[project.urls]
+Homepage = "https://github.com/nickynicolson/dwc-agent-py"
+Repository = "https://github.com/nickynicolson/dwc-agent-py"
+Issues = "https://github.com/nickynicolson/dwc-agent-py/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=22.0.0",
+    "flake8>=4.0.0",
+    "twine>=4.0.0",
+    "wheel>=0.37.0",
+    "build>=0.8.0"
+]
+
+[tool.setuptools]
+include-package-data = true
